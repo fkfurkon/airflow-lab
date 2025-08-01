@@ -1,0 +1,41 @@
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker volumes (don't commit database data)
+postgres_db_volume/
+
+# Airflow specific
+airflow.cfg
+airflow.db
+webserver_config.py
+
+# Screenshots (you'll add your 65xxxxxx.jpg here)
+*.jpg
+*.png
+*.gif
+!sample_dag_graph.jpg

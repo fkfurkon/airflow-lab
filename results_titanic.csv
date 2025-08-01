@@ -1,0 +1,9 @@
+Metric,Value
+Accuracy,0.7808988764044944
+True Negatives,87.0
+False Positives,22.0
+False Negatives,17.0
+True Positives,52.0
+Precision,0.7027027027027027
+Recall,0.7536231884057971
+F1-Score,0.7272727272727273
